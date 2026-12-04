@@ -2,12 +2,12 @@
 
 # Gilla Project Open Source
 
-I'm **Tdiz**. I decrypted **Gilla build 481502 (v70)**, the newest released version of Gilla, and turned it into a fully working Unity project. This is the project's first release on GitHub.
+I'm **Jay**. I decrypted **Gilla build latest (v71)**, the newest released version of Gilla, and turned it into a fully working Unity project. This is the project's first release on GitHub.
 
-⭐ **If you like it, please star this repository and [follow me on GitHub](https://github.com/Tdiz-1).** I'll keep it updated as new versions of Gilla come out, and starring is how you'll see the updates.
+⭐ **If you like it, please star this repository and [follow me on GitHub](https://github.com/jaylenjr161-design/).** I'll keep it updated as new versions of Gilla come out, and starring is how you'll see the updates.
 
 - **Found a bug?** Report it as an [issue](https://github.com/Tdiz-1/Gilla-Project-Open-Source/issues).
-- **Showing it off?** If anyone asks for the project, send them this link: https://github.com/Tdiz-1/Gilla-Project-Open-Source
+- **Showing it off?** If anyone asks for the project, send them this link: https://github.com/jaylenjr161-design/Gilla-Project-Open-Source
 - **Not tested on a headset yet.** It should work on Quest, but there may be issues in VR.
 
 ## What's in it
@@ -124,4 +124,4 @@ In Economy v2, skin crates are rolled by the game and only give skins you don't 
 - A few scripts started from code in [stripesvr/Gilla-Open-Source](https://github.com/stripesvr/Gilla-Open-Source).
 - Fan-made and not affiliated with Gilla's developers.
 
-Made by **Tdiz**. ⭐ Star the repo and [follow me](https://github.com/Tdiz-1) for updates.
+Made by **Jay**. ⭐ Star the repo and [follow me](https://github.com/jaylenjr161-design/) for updates.
