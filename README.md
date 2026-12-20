@@ -6,7 +6,7 @@ I'm **Jay**. I decrypted **Gilla build latest (v71)**, the newest released versi
 
 ⭐ **If you like it, please star this repository and [follow me on GitHub](https://github.com/jaylenjr161-design/).** I'll keep it updated as new versions of Gilla come out, and starring is how you'll see the updates.
 
-- **Found a bug?** Report it as an [issue](https://github.com/Tdiz-1/Gilla-Project-Open-Source/issues).
+- **Found a bug?** Report it as an [issue](https://github.com/Tdiz-1/Gilla-Project-Open-Source/issues). 
 - **Showing it off?** If anyone asks for the project, send them this link: https://github.com/jaylenjr161-design/Gilla-Project-Open-Source
 - **Not tested on a headset yet.** It should work on Quest, but there may be issues in VR.
 
